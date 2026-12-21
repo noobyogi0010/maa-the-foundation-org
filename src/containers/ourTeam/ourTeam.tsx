@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import SectionHeading from "../../components/sectionHeading/sectionHeading";
 import "./ourTeam.css";
-import founder from "../../assets/images/team1.jpg";
-import coFounder from "../../assets/images/team2.jpg";
+import founder from "../../assets/team/team1.jpg";
+import coFounder from "../../assets/team/team2.jpg";
 import team1 from "../../assets/team/team1.png";
 import team2 from "../../assets/team/team2.png";
 import team3 from "../../assets/team/team3.png";
@@ -94,7 +94,7 @@ export default function OurTeam() {
             <div className="flex flex-1 flex-col lg:flex-row">
               <div className="flex flex-col mb-8 lg:mb-4 lg:w-1/4 items-center lg:mr-6">
                 <img src={founder} alt="President" className="rounded-full w-2/6 lg:w-10/12 content-around lg:content-normal" />
-                <h4 className="text-center py-1 font-bold">Ankit Ranga</h4>
+                <h4 className="text-center py-1 font-bold">Dr. Ankit Ranga</h4>
                 <p className="text-center italic">President</p>
               </div>
               <div className="flex flex-col mb-8 lg:mb-4 lg:w-1/4 items-center lg:mr-6">
